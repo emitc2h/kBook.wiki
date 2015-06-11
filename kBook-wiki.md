@@ -1,7 +1,7 @@
 # Introduction
-kBook is a LHC Grid utility for ATLAS users designed to operate in the Tier3SW environment. Its purpose is to facilitate organization, submission and bookkeeping of data-processing jobs on the grid.
+kBook is a python-based LHC Grid utility for ATLAS users designed to operate in the Tier3SW environment. Its purpose is to facilitate organization, submission and bookkeeping of data-processing jobs on the grid.
 
-**It's a command-line tool that:**
+## It's a command-line tool that:
 * focuses the user on the pieces of information required to submit a job on the grid as opposed to the details of the syntax of the command-line panda tools,
 * allows you to submit and organize jobs on large numbers of input datasets,
 * provides you with a detailed report of the completion status of your jobs,
@@ -10,7 +10,16 @@ kBook is a LHC Grid utility for ATLAS users designed to operate in the Tier3SW e
 * provides a smart versioning system that allows you to effortlessly update and relaunch your jobs,
 * organizes jobs in chains, where the output of one job is used as input for the next, which permits reprocessing all the way back to RAW data to the final results in a single command.
 
-**Planned documentation:**
+## Quickstart on lxplus:
+* clone kBook in a directory of your choice, and cd there
+* setupATLAS
+* localSetupPandaClient
+* chmod a+x kBook.py
+* ./kBook.py
+* try typing 'help' and explore the possibilities!
+
+
+## Planned documentation:
 * Overview
 * Demonstration of features via use cases
 * User manual
