@@ -10,6 +10,6 @@
 * organizes jobs in chains, where the output of one job is used as input for the next, which permits reprocessing all the way back to RAW data to the final results in a single command.
 
 **Documentation:**
-* Brief overview
+* Overview
 * Demonstration of features via use cases
 * User manual
