@@ -11,12 +11,14 @@ kBook is a python-based LHC Grid utility for ATLAS users designed to operate in 
 * organizes jobs in chains, where the output of one job is used as input for the next, which permits reprocessing all the way back to RAW data to the final results in a single command.
 
 ## Quickstart on lxplus:
-* clone kBook in a directory of your choice, and cd there
-* setupATLAS
-* localSetupPandaClient
-* chmod a+x kBook.py
-* ./kBook.py
-* try typing 'help' and explore the possibilities!
+* In your home directory:
+  * git clone git@github.com:emitc2h/kBook.git kBook
+  * cd kBook/
+  * setupATLAS
+  * localSetupPandaClient
+  * chmod a+x kBook.py
+  * ./kBook.py
+  * try typing 'help' and explore the possibilities!
 
 
 ## Planned documentation:
