@@ -10,7 +10,7 @@ kBook is a LHC Grid utility for ATLAS users designed to operate in the Tier3SW e
 * provides a smart versioning system that allows you to effortlessly update and relaunch your jobs,
 * organizes jobs in chains, where the output of one job is used as input for the next, which permits reprocessing all the way back to RAW data to the final results in a single command.
 
-**Documentation:**
+**Planned documentation:**
 * Overview
 * Demonstration of features via use cases
 * User manual
