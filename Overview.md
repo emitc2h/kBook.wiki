@@ -25,7 +25,7 @@ test.txt:
     user.cohm.data15_13TeV.00267359.physics_MinBias.recon.ESD.f597.IXS.150614.1_EXT0/
     user.cohm.data15_13TeV.00267358.physics_MinBias.recon.ESD.f597.IXS.150614.1_EXT0/
 
-### Prun job (python)
+### Example: Create a prun job
 To create a chain starting with a prun job, do:
 
     kBook > create prun test
