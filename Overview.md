@@ -63,3 +63,33 @@ Finally, kBook asks you if you want to specify additional panda options:
     kBook : create : any additional panda options? > --mergeOutput
 
 Note that you can autocomplete the options. You can simply type '--' and hit tab twice to check all panda options known by kBook. You are not limited to these options however, but be careful that the option you specify really exists.
+
+### Submitting and Tracking jobs
+
+Assuming there are no problems with the chain creation, you may now do:
+
+    kBook > submit
+
+And kBook will submit all jobs not currently submitted, including the one just created. It will not resubmit jobs that are finished or running. If you are running on very large datasets, odds are good that some submissions will have to be retry. Instead of actively monitoring this by hand, kBook takes advantage of the crontab on lxplus (not tested on institutional clusters) to track your currently running jobs. All you need to do is:
+
+    kBook > track ls 0; ls 0/0
+
+The first argument 'track' is simply the command, and the rest are commands you can run each time kBook will check on your jobs in addition to updating and retrying. In this case, I'm simply listing the status of chain of index 0, and job of index 0 inside the same chain. This will display the status of the individual submissions. Every time a cronjob is run on lxplus, you get a report by email. kBook will then send you hourly reports about how your jobs are doing by email. kBook will ask you for how long you wish to track:
+
+    kBook : track : How many hours do you wish to track for? (max=96) 96
+
+kBook limits you to 96 hours of tracking, which is within the interval you can keep a grid proxy alive on lxplus. It will then ask you for your grid password and generate a proxy on the current lxplus machine. If you want to stop tracking, simply do:
+
+    kBook > track cancel
+
+Otherwise, kBook will just delete the cronjob after 96 hours. kBook will be careful not to interfere with other jobs you may have on your crontab.
+
+### Creating new versions of chains and jobs
+
+It is the nature of programming that very few things work on the first try. In case your jobs are failing on the grid because of a bug in your code, or you simply have updated you code and need to run again, you can simply create a new version of an existing kBook chain or job:
+
+    kBook > copy 0
+
+This will cause kBook to look at the paths you have provided for your code, files and input datasets, and create a new chain/job with the updated files. This means you can simply keep updating the same code and files. When you are ready to process datasets anew with your updated/corrected code/datasets, you simply use the 'copy' command and you 'submit' again.
+
+### Chaining jobs
