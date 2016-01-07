@@ -1,4 +1,4 @@
-# Introduction
+# Brief Introduction
 kBook is a python-based LHC Grid utility for ATLAS users designed to operate in the Tier3SW environment. Its purpose is to facilitate organization, submission and bookkeeping of data-processing jobs on the grid. It's close to being finalized and has all the major features implemented. However, it needs to be thoroughly tested, polished and documented. If you do try kBook, let me know of any bug you encounter. Thanks for participating in the testing!
 
 ## It's a command-line tool that
@@ -22,6 +22,5 @@ kBook is a python-based LHC Grid utility for ATLAS users designed to operate in 
 
 All it really need to work is the Tier3SW environment.
 
-
 ## Documentation
-* Overview
+* [Overview](https://github.com/emitc2h/kBook/wiki/Overview)
